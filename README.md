@@ -1,16 +1,19 @@
-# Titanic Survival Predictor - Streamlit Web App (Project 5)
+# Titanic Survival Prediction App
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ranisconsoligodwin-prog/titanic-streamlit-app-project-05/blob/main/Train_Model_Colab.ipynb)
+A small Streamlit app based on my Titanic machine learning practice project. It lets a user enter a few passenger details and view a model prediction.
 
-Interactive Streamlit ML web app deploying a Scikit-Learn `DecisionTreeClassifier` (`max_depth=4`) trained on the Titanic dataset (`pclass`, `sex`, `age`, `fare`).
+## Tools
+Python, Pandas, Scikit-learn and Streamlit.
 
 ## Files
-- `app.py` — Streamlit web app with `@st.cache_resource` model loading, input validation, sliders/selectors, `predict_proba` metric output, and error handling.
-- `train_model.py` — Script to train and export `model.joblib`.
-- `Train_Model_Colab.ipynb` — Colab notebook to train and download `model.joblib` without local setup.
-- `requirements.txt` — Python dependencies for Streamlit Community Cloud.
+- `app.py` – Streamlit application
+- `train_model.py` – Script used to train the model
+- `Train_Model_Colab.ipynb` – Notebook for training
+- `requirements.txt` – Required libraries
+- `model.joblib` – Saved model file
 
-## Deploy on Streamlit Community Cloud
-1. Open [Train_Model_Colab.ipynb](https://colab.research.google.com/github/ranisconsoligodwin-prog/titanic-streamlit-app-project-05/blob/main/Train_Model_Colab.ipynb) in Google Colab, run both cells to download `model.joblib`, and upload `model.joblib` to this GitHub repository (**Add file -> Upload files**).
-2. Go to [share.streamlit.io](https://share.streamlit.io/), sign in with GitHub, and deploy `ranisconsoligodwin-prog/titanic-streamlit-app-project-05` with main file `app.py`.
-3. Test the live URL (including on your phone) and take a prediction screenshot for submission.
+## Run locally
+1. Install the libraries: `pip install -r requirements.txt`
+2. Run: `streamlit run app.py`
+
+This is a student learning project. Predictions are for demonstration only.
